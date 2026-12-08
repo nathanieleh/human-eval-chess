@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-eval-chess"
+version = "0.0.1"
+description = "Compare Stockfish evaluations with rating-aware practical evaluations."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-chess",
+    "pandas",
+    "numpy",
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.setuptools]
+packages = ["core"]
